@@ -1,1 +1,1 @@
-Welcome to the jbol wiki!
+Welcome to the JBOL wiki!
