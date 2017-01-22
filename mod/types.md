@@ -1,6 +1,4 @@
 ```
-difference($other) :: {boolean}|({boolean}) -> {boolean} 
-intersection($other) :: {boolean}|({boolean}) -> {boolean} 
 isarray($a) :: (α) -> boolean
 isarray :: α| -> boolean
 isboolean($a) :: (α) -> boolean
@@ -23,5 +21,4 @@ isvoid($a) :: (α) -> boolean
 isvoid :: α| -> boolean
 mapdoc(filter) :: α|(β->γ) -> α
 mapobj(filter) :: object|(PAIR->PAIR) -> object
-set($elements) :: (α) -> {boolean}
 ```

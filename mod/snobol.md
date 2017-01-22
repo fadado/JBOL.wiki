@@ -10,34 +10,34 @@ BAL :: CURSOR| -> <CURSOR>
 BREAK($s) :: CURSOR|(string) -> CURSOR
 BREAKX($s) :: CURSOR|(string) -> <CURSOR>
 CHAR($n) :: (number) -> string
-DIFFER($s) :: (string;string) -> boolean
-DIFFER($s; $t) :: (string;string) -> boolean
+DIFFER($s) :: (string;string) -> CURSOR
+DIFFER($s; $t) :: (string;string) -> CURSOR
 DUPL($s; $n) :: (string;number) -> string
-EQ($m; $n) :: (number;number) -> boolean
+EQ($m; $n) :: (number;number) -> CURSOR
 FAIL :: CURSOR| -> CURSOR
 FENCE :: CURSOR| -> CURSOR
-GE($m; $n) :: (number;number) -> boolean
+GE($m; $n) :: (number;number) -> CURSOR
 G(pattern) :: CURSOR|(CURSOR|->CURSOR) -> CURSOR
-GT($m; $n) :: (number;number) -> boolean
-IDENT($s) :: (string;string) -> boolean
-IDENT($s; $t) :: (string;string) -> boolean
+GT($m; $n) :: (number;number) -> CURSOR
+IDENT($s) :: (string;string) -> CURSOR
+IDENT($s; $t) :: (string;string) -> CURSOR
 IF(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
-INTEGER($a) :: (α) -> boolean
-LE($m; $n) :: (number;number) -> boolean
+INTEGER($a) :: (α) -> CURSOR
+LE($m; $n) :: (number;number) -> CURSOR
 LEN($n) :: CURSOR|(number) -> CURSOR
-LEQ($s; $t) :: (string;string) -> boolean
-LGE($s; $t) :: (string;string) -> boolean
-LGT($s; $t) :: (string;string) -> boolean
-LLE($s; $t) :: (string;string) -> boolean
+LEQ($s; $t) :: (string;string) -> CURSOR
+LGE($s; $t) :: (string;string) -> CURSOR
+LGT($s; $t) :: (string;string) -> CURSOR
+LLE($s; $t) :: (string;string) -> CURSOR
 L($literal) :: CURSOR|(string) -> CURSOR
-LLT($s; $t) :: (string;string) -> boolean
-LNE($s; $t) :: (string;string) -> boolean
+LLT($s; $t) :: (string;string) -> CURSOR
+LNE($s; $t) :: (string;string) -> CURSOR
 LPAD($s; $n) :: (string;number) -> string
 LPAD($s; $n; $t) :: (string;number;string) -> string
-LT($m; $n) :: (number;number) -> boolean
+LT($m; $n) :: (number;number) -> CURSOR
 M :: CURSOR| -> string
 N :: CURSOR| -> string
-NE($m; $n) :: (number;number) -> boolean
+NE($m; $n) :: (number;number) -> CURSOR
 NOTANY($s) :: CURSOR|(string) -> CURSOR
 NOT(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
 NULL :: CURSOR -> CURSOR

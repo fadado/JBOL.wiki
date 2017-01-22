@@ -18,6 +18,6 @@ subset1_u :: [α]| -> <[α]>
 subset($k) :: [α]|(number) -> <[α]>
 subset_u :: [α]| -> <[α]>
 subset :: [α]| -> <[α]>
-take($k; $seed) :: [α]|(number; number) -> <α>
+take($k; $seed) :: [α]|(number;number) -> <α>
 take($k) :: [α]|(number) -> <α>
 ```

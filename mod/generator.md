@@ -9,9 +9,7 @@ count(generator) :: (<α>) -> number
 drop($n; generator) :: (number;<α>) -> <α>
 enum(generator) :: (<α>) -> <[number,α]>
 first(generator) :: (<α>) ->α
-isempty(generator) :: (<α>) -> boolean
 last(generator) :: (<α>) ->α
-nonempty(generator) :: (<α>) -> boolean
 nth($n; generator) :: (number;<α>-> α
 parallel(g1; g2; g3) :: (<α>,<β>...) -> <[α,β...]>
 parallel(g1; g2) :: (<α>,<β>) -> <[α,β]>

@@ -5,7 +5,7 @@ This wiki is the main **JBOL** documentation source (after the _code_ itself, of
 **JBOL** is a collection of modules for the **JQ** language.
 
 `jq` is a lightweight and flexible command-line JSON processor, and to use
-`jq` you must program in the **JQ** language, a pure and lazy functional language with an evaluation
+`jq` you must program in the **JQ** language, a lazy functional language with an evaluation
 model based in (choose one option) 1) the _backtrack monad with state_ or, 2) the _goal-directed style_
 of the **SNOBOL** and **Icon** languages.
 
