@@ -9,4 +9,5 @@ minimum(generator) :: (<number>) -> number
 odd($n) :: (number) -> boolean
 product(generator) :: (<number>) -> number
 sum(generator) :: (<number>) -> number
+tobase($b) :: number|(number) -> string
 ```

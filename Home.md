@@ -14,7 +14,7 @@ The name **JBOL** has been chosen to honor the inspirational **SNOBOL** influenc
 ### Installation
 
 All modules provided are in the repository `fadado.github.io` directory. Copy this
-directory to your top-level **jq** modules path with a command equivalent to
+directory to your top-level `jq` modules path with a command equivalent to
 
 ```sh
 $ cp -r fadado.github.io TOP-PATH
@@ -31,7 +31,7 @@ $ jq -LTOP-PATH -f script.jq
 
 ### Usage
 
-In your **jq** scripts include or import modules with directives like
+In your `jq` scripts include or import modules with directives like
 
 ```jq
 import "fadado.github.io/regexp" as re;

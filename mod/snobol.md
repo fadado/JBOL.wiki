@@ -16,12 +16,12 @@ DUPL($s; $n) :: (string;number) -> string
 EQ($m; $n) :: (number;number) -> CURSOR
 FAIL :: CURSOR| -> CURSOR
 FENCE :: CURSOR| -> CURSOR
+FIND($s) ::CURSOR|(pattern) -> <CURSOR>
 GE($m; $n) :: (number;number) -> CURSOR
 G(pattern) :: CURSOR|(CURSOR|->CURSOR) -> CURSOR
 GT($m; $n) :: (number;number) -> CURSOR
 IDENT($s) :: (string;string) -> CURSOR
 IDENT($s; $t) :: (string;string) -> CURSOR
-IF(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
 INTEGER($a) :: (α) -> CURSOR
 LE($m; $n) :: (number;number) -> CURSOR
 LEN($n) :: CURSOR|(number) -> CURSOR
@@ -36,15 +36,17 @@ LPAD($s; $n) :: (string;number) -> string
 LPAD($s; $n; $t) :: (string;number;string) -> string
 LT($m; $n) :: (number;number) -> CURSOR
 M :: CURSOR| -> string
+MOVE($n) :: CURSOR|(number) -> CURSOR
 N :: CURSOR| -> string
 NE($m; $n) :: (number;number) -> CURSOR
+NO(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
 NOTANY($s) :: CURSOR|(string) -> CURSOR
-NOT(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
 NULL :: CURSOR -> CURSOR
 ORD($s) :: (string) -> number
 P :: CURSOR| -> string
 POS($n) :: CURSOR|(number) -> CURSOR
 REM :: CURSOR| -> CURSOR
+REMOVE($s) :: (string) -> string
 REPLACE($s; $t; $u) :: (string;string;string) -> string
 REVERSE($s) :: (string) -> string
 RPAD($s; $n) :: (string;number) -> string
@@ -61,4 +63,5 @@ TAB($n) :: CURSOR|(number) -> CURSOR
 TRIM($s) :: (string) -> string
 U :: string| -> <CURSOR>
 U($subject) :: (string) -> <CURSOR>
+YES(pattern) ::CURSOR|(CURSOR|->CURSOR) -> CURSOR
 ```
