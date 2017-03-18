@@ -1,7 +1,5 @@
 ## Frequently Asked Questions
 
-* [Related resources](#related-resources)
-
 ### Related resources
 
 #### How can I learn **jq**?

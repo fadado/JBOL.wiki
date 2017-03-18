@@ -8,6 +8,7 @@ min($a; $b) :: (number;number) -> number
 minimum(generator) :: (<number>) -> number
 odd($n) :: (number) -> boolean
 product(generator) :: (<number>) -> number
+sign($n) :: (number) -> number
 sum(generator) :: (<number>) -> number
 tobase($b) :: number|(number) -> string
 ```

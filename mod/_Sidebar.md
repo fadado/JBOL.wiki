@@ -4,6 +4,7 @@
     * [[types]]
     * [[set]]
     * [[math]]
+    * [[schema]]
     * [[generator]]
         * [[chance]]
         * [[choice]]

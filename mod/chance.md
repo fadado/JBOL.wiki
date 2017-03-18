@@ -1,5 +1,3 @@
-Warning: API not stable! Ideas are accepted...
-
 ```
 randomize :: -> number
 randomize($seed) :: (number) -> number

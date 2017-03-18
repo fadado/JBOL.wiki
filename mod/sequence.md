@@ -9,8 +9,8 @@ fibstr($s; $t) :: (string;string) -> <number>
 geometric($a; $r) :: (number;number) -> <number>
 harmonic :: -> <number>
 leibniz :: -> <number>
-modules($m) :: (number)-> <number>
-modules :: number| -> <number>
+moduli($m) :: (number)-> <number>
+moduli :: number| -> <number>
 multiples($n) :: (number) -> <number>
 multiples :: number| -> <number>
 naturals :: -> <number>

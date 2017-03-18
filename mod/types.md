@@ -3,6 +3,8 @@ isarray($a) :: (α) -> boolean
 isarray :: α| -> boolean
 isboolean($a) :: (α) -> boolean
 isboolean :: α| -> boolean
+isinteger($a) :: (α) -> boolean
+isinteger :: α| -> boolean
 isiterable($a) :: (α) -> boolean
 isiterable :: α| -> boolean
 isleaf($a) :: (α) -> boolean

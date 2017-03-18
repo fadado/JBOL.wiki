@@ -1,10 +1,8 @@
 * [[Home]]
-    * [[Installation|Home#installation]]
-    * [[Usage|Home#usage]]
-* [[Modules]]
 * [[FAQ]]
 * [[Examples]]
 * [[Tests]]
+* [[Modules]]
 * [[Contributing]]
 
 <!--

@@ -4,10 +4,11 @@ assert($predicate; $message) :: (boolean;string) -> α
 every(generator) :: (<boolean> -> boolean)
 failure(generator) :: (<α>) -> boolean
 iterate(filter) :: α|(α|->α) -> <α>
-keep_if(predicate; item) :: (boolean;α) -> α
-keep_if(predicate) :: α|(boolean) -> α
+keep(predicate; item) :: (boolean;α) -> α
+keep(predicate) :: α|(boolean) -> α
 loop(filter) :: α|(α|->α) -> <α>
 once(generator) :: (<α>) -> α
+rule(antecedent; consequent) :: α|(boolean; boolean) -> boolean
 some(generator) :: (<boolean> -> boolean)
 success(generator) :: (<α>) -> boolean
 tabulate(filter) :: (number|->α) -> <α>
