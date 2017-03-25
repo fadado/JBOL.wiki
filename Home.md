@@ -1,5 +1,3 @@
-This wiki is the main **JBOL** documentation source (after the _code_ itself, of course).
-
 ## ≈ JBOL ≈
 
 **JBOL** is a collection of modules for the **JQ** language.
